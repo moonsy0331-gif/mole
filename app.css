@@ -1,0 +1,15 @@
+.grid {
+    width:606px;
+    height: 606px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.square {
+    width: 200px;
+    height: 200px;
+    border: solid #000 1px;
+}
+.mole {
+    background-image: url("./ai-generated-9545260_640.jpg");
+    background-size: cover;
+}
